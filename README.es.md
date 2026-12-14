@@ -32,7 +32,7 @@
 <sub>Las cifras de la imagen salen del catálogo en vivo del 2026-10-24; la referencia es siempre el catálogo en vivo y el esquema de las herramientas.</sub>
 
 > **Actualización (2026-10-09):** se retiraron las dos herramientas de limpieza de datos. Para limpiar, clasificar,
-> extraer o resumir los datos que recopilas, usa la [API de IA](https://everyinfra.com/en/products/ai):
+> extraer o resumir los datos que recopilas, usa la [API de IA](https://everyinfra.com/en/market/ai?utm_source=github&utm_medium=readme&utm_campaign=everyai-plugin&utm_content=intro):
 > `POST /api/v1/chat/completions`, compatible con OpenAI, también disponible como la herramienta MCP
 > `everyinfra_chat`. Es gratuita para las cuentas que han recargado saldo, con límites por minuto que dependen
 > del total recargado.

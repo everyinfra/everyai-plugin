@@ -32,7 +32,7 @@
 <sub>Numbers in the image come from the live catalog on 2026-10-24; the live catalog and tool schemas are authoritative.</sub>
 
 > **Update (2026-10-09):** the two data cleanup tools have been retired. To clean, classify,
-> extract or summarize the data you collect, use the [AI API](https://everyinfra.com/en/products/ai):
+> extract or summarize the data you collect, use the [AI API](https://everyinfra.com/en/market/ai?utm_source=github&utm_medium=readme&utm_campaign=everyai-plugin&utm_content=intro):
 > OpenAI-compatible `POST /api/v1/chat/completions`, also available as the MCP tool
 > `everyinfra_chat`. It is free for accounts that have topped up, with per-minute limits that follow
 > cumulative top-ups.
@@ -120,7 +120,7 @@ python3 scripts/validate.py
 
 This offline check validates packaging, local documentation links, the single-skill boundary, metadata and fixtures. It does not send messages, allocate resources or verify a production account. [Contribution guidance](CONTRIBUTING.md) and [the release checklist](RELEASING.md) describe the remaining checks.
 
-Source publication, tagged releases, official marketplace acceptance and live service verification are separate milestones. Maintained by [EveryInfra](https://everyinfra.com). Licensed under [Apache-2.0](LICENSE).
+Source publication, tagged releases, official marketplace acceptance and live service verification are separate milestones. Maintained by [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyai-plugin&utm_content=validate_and_contribute). Licensed under [Apache-2.0](LICENSE).
 
 <!-- company-info -->
 ## Company

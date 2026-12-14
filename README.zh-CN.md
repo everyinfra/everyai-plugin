@@ -31,7 +31,7 @@
 
 <sub>图中数字取自 2026-10-24 的线上目录，以线上目录和工具定义为准。</sub>
 
-> **更新（2026-10-09）：**数据清洗工具已下线。要清洗、分类、抽取或总结采集到的数据，请用 [AI 接口](https://everyinfra.com/products/ai)：兼容 OpenAI 的 `POST /api/v1/chat/completions`，MCP 里是 `everyinfra_chat`，充值过的账户免费调用，按累计充值分档限速。
+> **更新（2026-10-09）：**数据清洗工具已下线。要清洗、分类、抽取或总结采集到的数据，请用 [AI 接口](https://everyinfra.com/market/ai?utm_source=github&utm_medium=readme&utm_campaign=everyai-plugin&utm_content=intro)：兼容 OpenAI 的 `POST /api/v1/chat/completions`，MCP 里是 `everyinfra_chat`，充值过的账户免费调用，按累计充值分档限速。
 
 EveryAI 用于已经拿到文本之后的分类、抽取、翻译和摘要。先限定输入与输出格式，再调用当前可用模型，最后验证结果能否用于后续自动化。
 
@@ -73,6 +73,6 @@ python3 scripts/validate.py
 
 上述命令只做本地包结构、文档链接、元数据与示例校验，不产生付费调用。更具体的能力限制、错误处理和结果标准见[英文说明](README.md)与[工作流程](docs/workflow.md)。
 
-GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com)，许可证为 [Apache-2.0](LICENSE)。
+GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyai-plugin&utm_content=sec4)，许可证为 [Apache-2.0](LICENSE)。
 
 **免费吗？** 充值过的账户免费调用 AI 接口，不扣余额；按累计充值分档限速（不满 $100 每分钟 50 次，满 $100 每分钟 500 次，满 $500 每分钟 5,000 次，账户内所有 Key 合计）。这个接口用来整理你在 EveryInfra 采集的数据。
