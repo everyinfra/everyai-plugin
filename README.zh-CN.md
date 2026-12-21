@@ -73,6 +73,18 @@ python3 scripts/validate.py
 
 上述命令只做本地包结构、文档链接、元数据与示例校验，不产生付费调用。更具体的能力限制、错误处理和结果标准见[英文说明](README.md)与[工作流程](docs/workflow.md)。
 
-GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyai-plugin&utm_content=sec4)，许可证为 [Apache-2.0](LICENSE)。
+GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com/en/docs?ref=d1-repo-everyai-b1)，许可证为 [Apache-2.0](LICENSE)。
 
 **免费吗？** 充值过的账户免费调用 AI 接口，不扣余额；按累计充值分档限速（不满 $100 每分钟 50 次，满 $100 每分钟 500 次，满 $500 每分钟 5,000 次，账户内所有 Key 合计）。这个接口用来整理你在 EveryInfra 采集的数据。
+
+<!-- ecosystem-shelf -->
+## EveryInfra 官方开发者生态货架（138 平台 · 1,142 项结构化 API）
+
+- **官方云端 CLI**（免本地 Chrome/Cookie）：[`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli)（`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`）
+- **Dify Marketplace 官方插件**：[EveryInfra 官方插件](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
+- **n8n 官方认证节点**：[`n8n-nodes-everyinfra@0.2.3`](https://github.com/everyinfra/n8n-nodes-everyinfra)
+- **官方 Chrome 扩展**：[EveryInfra Chrome Web Store](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)
+- **MCP 服务与多语言/框架 SDK**（Node / Python / Go / Ruby / LangChain / CrewAI / LlamaIndex / Haystack / PydanticAI / OpenAI Agents / Vercel AI）：[`everyinfra/everyinfra-agent-plugins`](https://github.com/everyinfra/everyinfra-agent-plugins)
+- **完整 API 文档与控制台**：[everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-repo-everyai-b1)
+<!-- /ecosystem-shelf -->
+
