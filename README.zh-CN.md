@@ -78,7 +78,7 @@ GitHub 源码公开不等于已在官方插件市场上架，也不代表 API �
 **免费吗？** 充值过的账户免费调用 AI 接口，不扣余额；按累计充值分档限速（不满 $100 每分钟 50 次，满 $100 每分钟 500 次，满 $500 每分钟 5,000 次，账户内所有 Key 合计）。这个接口用来整理你在 EveryInfra 采集的数据。
 
 <!-- ecosystem-shelf -->
-## EveryInfra 官方开发者生态货架（138 平台 · 1,142 项结构化 API）
+## EveryInfra 官方开发者生态货架（156 平台 · 1,595 项结构化 API）
 
 - **官方云端 CLI**（免本地 Chrome/Cookie）：[`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli)（`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`）
 - **Dify Marketplace 官方插件**：[EveryInfra 官方插件](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
